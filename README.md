@@ -33,6 +33,13 @@ MahaCura is a modern, AI-powered hormonal health ecosystem designed to synchroni
 
 ## Getting Started
 
+### Maintenance mode
+
+Maintenance mode is currently enabled by default for all website pages and API routes.
+Visitors receive a branded maintenance page with HTTP 503, `Retry-After`, and no-cache headers.
+Waitlist submissions return HTTP 503 without saving data.
+Set `MAINTENANCE_MODE=false` in the server environment and restart or redeploy to reopen the site.
+
 ### Prerequisites
 
 - Node.js 18.0 or higher
